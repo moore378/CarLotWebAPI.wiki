@@ -7,7 +7,7 @@ Use Web API when you need to create a basic CRUD Rest based web service.  For a
 Creating the Web API Project
 In VS -> New Project -> ASP.NET Web Application (.NET Framework)
 
-![](https://www.evernote.com/shard/s502/res/41969d70-0a04-b144-d8c4-3240b1a90781)
+![](https://www.evernote.com/client/web#?an=true&n=6ae7c30b-fa69-fdcd-dafa-b3d069109409&)
 
 There is scaffolding in Web API
 
